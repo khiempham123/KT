@@ -158,3 +158,14 @@ function consoleText() {
 		console["log"](_0x381565(0x1ba), _0x53df83);
 }
 swRegistration(), consoleText();
+
+// Envelope functionality
+const envelope = document.getElementById('envelope');
+let isOpened = false;
+
+envelope.addEventListener('click', function() {
+	if (!isOpened) {
+		envelope.classList.add('opened');
+		isOpened = true;
+	}
+});
